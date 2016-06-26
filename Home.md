@@ -10,5 +10,5 @@ This game is an Single Player FPS designed to be a Doom clone made with Godot Ga
 
 Your Objective is to kill anything moving. A demon is moving? Kill that!! Heck even if a chair moves you should kill that too!
 
-#Future
-I may add a multiplayer if I'm satisfied with the Single Player mechanic.
+#Multiplayer
+As of now, a simple client server interaction are present but the project will still be focus on having a SP content first.
